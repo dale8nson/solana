@@ -1,4 +1,4 @@
-"usse client"
+"use client"
 import { MouseEventHandler } from "react";
 
 const HamburgerButton = ({onClick}:{onClick:MouseEventHandler}) => {
